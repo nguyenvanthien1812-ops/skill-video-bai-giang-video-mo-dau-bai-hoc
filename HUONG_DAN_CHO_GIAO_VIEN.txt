@@ -80,9 +80,15 @@ Sau khi hoàn thành 2 bước trên, Thầy/Cô chỉ cần mở Google Antigra
      chèn ảnh sắc nét, có câu hỏi và khung ghi nhớ chốt kiến thức.
    - AI gửi file PPTX hoàn chỉnh kèm đường dẫn mở trực tiếp.
 
-3. Lồng tiếng AI & Xuất Video bài giảng MP4:
-   - Muốn lồng tiếng: Kéo thả file PPTX vào file [ LONG_TIENG_AI.bat ]
-     -> Chọn giọng đọc Cô Hoài My hoặc Thầy Nam Minh.
+3. Lồng tiếng AI Offline (Giọng thật của Thầy/Cô + 25 giọng 3 miền) & Xuất Video MP4:
+   - Nghe thử & chọn giọng trực tiếp ngay trên khung chat Antigravity:
+     Chỉ cần nhắn: "Nghe thử 1 số giọng nữ ở miền Bắc" hoặc "Nghe thử giọng Trúc Ly"
+     -> AI xuất file mẫu / phát thẳng ra loa cho Thầy/Cô nghe thử và chốt chọn!
+   - Hoặc nhấp đúp [ CHON_GIONG_DOC.bat ] để mở Phòng Nghe Thử trên trình duyệt Web,
+     hoặc thu âm 5-8 giây nhân bản CHÍNH GIỌNG THẬT CỦA THẦY/CÔ trên CIT Voice Studio.
+   - Nếu máy chưa cài CIT Voice Studio: Nhấp đúp [ CAI_DAT_CIT_VOICE.bat ] (1-Click).
+   - Muốn lồng tiếng Slide: Kéo thả file PPTX vào file [ LONG_TIENG_AI.bat ]
+     (hoặc nhắn AI "Lồng tiếng cho file slide này giúp tôi").
    - Muốn xuất video MP4: Kéo thả file PPTX vào file [ XUAT_VIDEO_TU_PPTX.bat ]
      -> Hệ thống tự động xuất video MP4 Full HD 1080p sắc nét để trình chiếu!
 

@@ -5,18 +5,19 @@ description: >-
   (1) Tạo kịch bản & prompt Veo 3 cho video khởi động bài học (warm-up video) 60–80 giây đồng nhất nhân vật;
   (2) Soạn slide PowerPoint (PPTX) bài giảng dạy học chuẩn mực sư phạm GDPT 2018 từ file Giáo án Word, SGK, PDF hay hình ảnh,
   tự động lọc sạch slide hành chính, đi thẳng vào tiến trình 3 bước trực quan (Quan sát kênh hình -> Thảo luận phát vấn -> Em cần ghi nhớ chốt ghi vở),
-  font Times New Roman, cỡ chữ to rõ, công thức Toán OMML chỉnh sửa trực tiếp, hỗ trợ viết lời bình vào Notes, lồng tiếng AI Edge-TTS và xuất video bài giảng MP4 Full HD.
+  font Times New Roman, cỡ chữ to rõ, công thức Toán OMML chỉnh sửa trực tiếp, hỗ trợ viết lời bình vào Notes, lồng tiếng AI Offline CIT Voice Studio (nhân bản giọng thật của Thầy/Cô + 25 giọng 3 miền + dự phòng Edge-TTS), nghe thử & chọn giọng trực tiếp ngay trên khung chat Antigravity và xuất video bài giảng MP4 Full HD.
   Kích hoạt khi giáo viên yêu cầu:
   - Về Video khởi động: "tôi muốn tạo kịch bản video mở đầu bài học", "tôi muốn làm video", "tôi muốn viết kịch bản video", "tạo video bài học",
     "làm video khởi động", "viết prompt veo 3", "tạo kịch bản video", "làm video mở đầu bài", "tạo video mở đầu bài học", "tạo prompt video",
     "viết kịch bản cho video", "làm video cho bài học", "tôi cần video khởi động", "lên kịch bản video", "kịch bản video mở đầu".
-  - Về Soạn Slide PPTX: "tôi muốn làm pptx", "tôi muốn tạo pptx", "tôi muốn làm slide", "tôi muốn tạo slide", "làm pptx", "tạo pptx",
+  - Về Soạn Slide PPTX & Giọng đọc AI: "tôi muốn làm pptx", "tôi muốn tạo pptx", "tôi muốn làm slide", "tôi muốn tạo slide", "làm pptx", "tạo pptx",
     "làm slide", "tạo slide", "soạn slide", "tạo slide bài giảng", "làm pptx từ giáo án", "soạn slide khtn", "làm slide bài dạy",
     "tạo bài giảng pptx", "làm slide từ pdf", "tạo slide chuẩn sư phạm", "soạn pptx bài giảng", "làm pptx từ sách giáo khoa",
     "soạn bài giảng powerpoint", "tôi có kịch bản slide rồi", "làm theo kịch bản của tôi", "tôi đã soạn sẵn nội dung", "chỉ cần chèn ảnh vào slide",
     "làm slide toán", "soạn slide môn toán", "tạo slide công thức toán", "slide toán omml", "công thức toán slide", "soạn bài giảng toán",
     "tôi có file pptx rồi tôi muốn viết lời bình", "tôi có file pptx rồi", "tôi muốn viết lời bình", "thêm lời bình cho slide",
-    "viết lời bình pptx", "viết lời bình cho slide", "lồng tiếng pptx", "xuất video từ pptx", "làm video bài giảng từ pptx".
+    "viết lời bình pptx", "viết lời bình cho slide", "lồng tiếng pptx", "xuất video từ pptx", "làm video bài giảng từ pptx",
+    "nghe thử giọng", "chọn giọng đọc", "đổi giọng đọc", "dùng giọng của tôi", "nhân bản giọng nói", "cit voice".
 ---
 
 # 🌟 BỘ TIỆN ÍCH KÉP: TẠO VIDEO KHỞI ĐỘNG VÀ SOẠN SLIDE BÀI GIẢNG CHUẨN MỰC SƯ PHẠM
@@ -363,13 +364,27 @@ Khi tạo file PPTX trên máy tính giáo viên:
    ```bash
    python scripts/them_loi_binh_pptx.py "<file.pptx>" --inject-json "<file_notes.json>"
    ```
-2. **Lồng tiếng AI giọng đọc phát thanh viên**:
-   - Sử dụng Edge-TTS miễn phí với 2 giọng đọc chuẩn:
-     + **Cô Hoài My**: Nữ miền Bắc nhẹ nhàng, truyền cảm.
-     + **Thầy Nam Minh**: Nam miền Bắc trầm ấm, dõng dạc.
-   - Thầy/Cô chỉ cần kéo thả file PPTX vào **`LONG_TIENG_AI.bat`** hoặc AI chạy script:
+2. **Lồng tiếng AI giọng đọc phát thanh viên & Giọng thật của Thầy/Cô (Hybrid Offline CIT + Edge-TTS)**:
+   - **Ưu tiên 1 — CIT Voice Studio (100% Offline, 48 kHz, Tự động đánh thức khi cần — Cách 3):**
+     + Hỗ trợ **Giọng Nhân Bản của chính Thầy/Cô** (thu âm 5–8 giây trong ứng dụng CIT Voice Studio) và **25 giọng chuẩn 3 miền Bắc – Trung – Nam** (`Hải Đăng`, `Trúc Ly`, `Minh Đức`, `Thiện Minh`, `Quang Sơn`, `Ngọc Trân`, `Thái Sơn`, `Thùy Dung`...).
+     + Hỗ trợ thẻ ngắt nghỉ sư phạm `[nghỉ 1.5s]`, `[nghỉ 2s]` và cảm xúc `[cười]`.
+     + Giáo viên chưa biết chọn giọng nào chỉ cần mở **`CHON_GIONG_DOC.bat`** (hoặc chạy `python scripts/cit_voice_bridge.py --web-ui`) để **nghe thử trực tiếp từng giọng** trên trình duyệt và bấm ghim giọng ưa thích làm mặc định!
+     + Nếu giáo viên chưa cài CIT, có thể chạy 1-click **`CAI_DAT_CIT_VOICE.bat`**.
+   - **Dự phòng (Online):** Microsoft Edge-TTS (`Cô Hoài My`, `Thầy Nam Minh`) tự động dùng khi máy chưa cài CIT Voice Studio.
+   - **Cách chạy:** Kéo thả file PPTX vào **`LONG_TIENG_AI.bat`** (cho phép nghe thử trực tiếp bằng `nghe <số>` hoặc mở `web`), hoặc AI Agent chạy:
      ```bash
-     python scripts/long_tieng_pptx.py "<file_CoLoiBinh.pptx>" --voice "1"
+     # Tự động ưu tiên giọng ưa thích đã ghim / giọng nhân bản / CIT Offline (Cách 3)
+     python scripts/long_tieng_pptx.py "<file_CoLoiBinh.pptx>" --voice "auto"
+     # Hoặc chỉ định đích danh tên giọng (VD: "Thầy Thiện", "Trúc Ly", "Hải Đăng", hoặc "1"/"2" cho Edge-TTS)
+     python scripts/long_tieng_pptx.py "<file_CoLoiBinh.pptx>" --voice "Hải Đăng"
      ```
+   - **Quy tắc cho AI Agent khi Giáo viên muốn nghe thử / chọn giọng ngay trên khung chat Antigravity:**
+     + **Thầy/Cô chỉ cần nhắn thẳng vào chat** (ví dụ: *"cho tôi nghe thử giọng để chọn"*, *"nghe thử giọng Trúc Ly"*, *"tôi muốn dùng giọng của tôi"*), KHÔNG cần mở file `.bat` bên ngoài:
+       1. *Nếu Thầy/Cô nói nghe thử đích danh 1 giọng* (VD: *"nghe thử giọng Trúc Ly"*): AI chạy `python scripts/cit_voice_bridge.py --preview "Trúc Ly"` để **loa máy tính phát tiếng đọc mẫu trực tiếp ngay lập tức** (và nếu muốn nghe lại nhiều lần, tạo Widget nghe thử HTML nhúng `<agent-embed>` vào khung chat).
+       2. *Nếu Thầy/Cô muốn nghe thử theo nhóm / vùng miền hoặc vài giọng hay để chọn* (VD: *"tôi muốn nghe thử 1 số giọng nữ ở miền bắc"*, *"nghe thử giọng nam miền nam"*): AI chạy 1 lệnh lọc & xuất hàng loạt file MP3 mẫu:
+          `python scripts/cit_voice_bridge.py --preview-batch --gender female --region North --out-dir "<artifact_dir>/voice_samples"`
+          (truyền `--gender male|female` và `--region North|Central|South` tương ứng, hoặc bỏ trống để lấy đa dạng các giọng tiêu biểu), sau đó trình bày bảng tên giọng kèm mô tả phong cách và link `[▶ Nghe thử](file:///...)` ngay trong khung chat để Thầy/Cô bấm nghe từng giọng (hoặc chạy `--preview` phát lần lượt qua loa nếu Thầy/Cô yêu cầu phát ra loa).
+       3. *Khi Thầy/Cô chốt chọn giọng (VD: "Chọn giọng Ngọc Huyền nhé")*: AI chạy `python scripts/cit_voice_bridge.py --set-default "Ngọc Huyền"` để ghim mặc định cho mọi bài giảng về sau.
+       4. *Nếu Thầy/Cô nói "Tôi muốn dùng giọng của chính tôi"*: AI chạy `python scripts/cit_voice_bridge.py --open-cit` để mở sẵn cửa sổ CIT Voice Studio cho Thầy/Cô thu âm mẫu 5–8 giây.
 3. **Xuất video bài giảng MP4 Full HD 1080p**:
    - Kéo thả file PPTX vào **`XUAT_VIDEO_TU_PPTX.bat`** để PowerPoint tự động kết xuất video MP4 Full HD 1080p hoàn chỉnh!

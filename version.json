@@ -1,11 +1,16 @@
 {
   "name": "tao-slide-va-video-khoi-dong",
-  "version": "2.1.2",
-  "release_date": "2026-11-02",
+  "version": "2.2.0",
+  "release_date": "2026-11-22",
   "description": "Bộ Tiện Ích Sư Phạm 3-Trong-1 GDPT 2018: (1) Soạn Slide PowerPoint 16:9 chuẩn sư phạm từ Giáo án Word/SGK -> Viết lời bình Notes -> Lồng tiếng AI phát thanh viên -> Xuất Video bài giảng MP4 Full HD 1080p; (2) Tạo Web Video Tương Tác E-Learning chống tua nhanh 100%, 10 dạng câu hỏi chuẩn GDPT 2018 Mastery Gate >= 80%, tự phân lớp Google Sheets, bảo mật & đổi mật khẩu Chế độ Thầy Cô 1-click kèm hướng dẫn đưa lên Netlify; (3) Tạo kịch bản & Prompt Veo 3 Video khởi động bài học 60-80s đồng nhất nhân vật.",
   "author": "Thầy Nguyễn Văn Thiện - Trường THCS Ứng Hòe",
   "github_repo": "nguyenvanthien1812-ops/skill-video-bai-giang-video-mo-dau-bai-hoc",
   "changelog": {
+    "2.2.0": [
+      "TÍCH HỢP CIT VOICE STUDIO OFFLINE 100% + CÁCH 3 TỰ ĐỘNG ĐÁNH THỨC KHI CẦN (scripts/cit_voice_bridge.py & scripts/long_tieng_pptx.py): Tự động đánh thức CIT Voice Studio chạy ngầm khi lồng tiếng slide/video, hỗ trợ Giọng Nhân Bản của chính Thầy/Cô + 25 giọng phát thanh viên 3 miền (48 kHz) và tự dự phòng Edge-TTS nếu máy chưa cài CIT.",
+      "RA MẮT PHÒNG NGHE THỬ & CHỌN GIỌNG ĐỌC AI TRỰC QUAN (CHON_GIONG_DOC.bat & LONG_TIENG_AI.bat): Giáo viên dễ dàng bấm nghe thử từng giọng ngay trên trình duyệt web hoặc gõ 'nghe <số>' trên CMD trước khi chọn, ghim giọng ưa thích làm mặc định và mở nhanh CIT để thu âm 5-8 giây tạo giọng cá nhân.",
+      "CÀI ĐẶT 1-CLICK TỪ GITHUB (CAI_DAT_CIT_VOICE.bat & 1_CAI_DAT_MOI_TRUONG.bat): Cho phép giáo viên tải và cài đặt tự động CIT Voice Studio từ GitHub Releases chính thức mà không làm nặng dung lượng kho lưu trữ GitHub."
+    ],
     "2.1.1": [
       "TẬP TRUNG SƯ PHẠM TUYỆT ĐỐI CHO HỌC SINH — ẨN CÁC ĐIỂM DỪNG & CHẤM MỐC GIÂY KHI TẮT CHẾ ĐỘ THẦY CÔ (templates/video_tuong_tac_template.html): Ở chế độ Học sinh (⚙️ Thầy Cô: TẮT), hệ thống tự động ẩn hoàn toàn khung Tiến độ các điểm dừng tương tác (#lessonInfoBox) cùng các chấm mốc giây trên thanh tua (#checkpointMarkersContainer) để học sinh tập trung nghe giảng liền mạch, không nhìn chằm chằm vào mốc giây chờ câu hỏi. Chỉ khi bật Chế độ Thầy Cô (🔓 Thầy Cô: BẬT) thì danh sách các điểm dừng và chấm mốc mới hiển thị để giáo viên bấm nhảy nhanh tới kiểm tra câu hỏi.",
       "BỔ SUNG LỘ TRÌNH C & MẪU CÂU LỆNH SỐ 5 (ĐÃ CÓ SẴN FILE SLIDE POWERPOINT .PPTX -> VIẾT LỜI BÌNH -> LỒNG TIẾNG AI -> XUẤT VIDEO MP4 -> TẠO WEB VIDEO TƯƠNG TÁC) đồng bộ trên SKILL.md, references/tao_video_tuong_tac.md và HUONG_DAN_CHO_GIAO_VIEN.txt."

@@ -37,12 +37,11 @@ if not exist "%PPTX_FILE%" (
 )
 
 echo.
-echo [CHON GIONG DOC PHAT THANH VIEN AI]:
-echo   [1] Co Hoai My   (Giong nu mien Bac - Nhe nhang, truyen cam, chuan co giao)
-echo   [2] Thay Nam Minh (Giong nam mien Bac - Dong dac, tram am, chuan thay giao)
+echo [*] Dang khoi tao danh sach giong doc AI (tu dong danh thuc CIT Voice Studio)...
+echo     - Co the go "nghe <so>" de nghe thu truc tiep qua loa
+echo     - Hoac go "web" de mo Phong Nghe Thu & Thu Giong Cua Ban tren trinh duyet!
 echo.
-set "VOICE_OPT=1"
-set /p "VOICE_OPT=[*] Thay/Co chon [1 hoac 2, Nhan Enter de mac dinh chon 1]: "
+set "VOICE_OPT=ask"
 
 set "PYTHON_EXE="
 python -c "import sys" >nul 2>&1 && set "PYTHON_EXE=python"

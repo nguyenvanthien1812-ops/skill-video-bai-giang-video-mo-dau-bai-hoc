@@ -18,7 +18,7 @@
 - Lọc sạch 100% slide hành chính rườm rà (Mục tiêu, Năng lực, Yêu cầu cần đạt...).
 - Trục sư phạm 3 bước trực quan: *Kênh hình quan sát $\to$ Câu hỏi thảo luận phát vấn $\to$ Khung Em cần ghi nhớ (chốt kiến thức ghi vở)*.
 - Font chữ Times New Roman 100%, cỡ chữ to rõ, công thức Toán học Native OMML vector chỉnh sửa trực tiếp trong PowerPoint.
-- Tự động ghi lời bình vào Notes, hỗ trợ lồng tiếng AI phát thanh viên (Edge-TTS) và render video MP4 Full HD 1080p.
+- Tự động ghi lời bình vào Notes, hỗ trợ lồng tiếng AI Offline **CIT Voice Studio** (nhân bản giọng thật của Thầy/Cô + 25 giọng 3 miền 48 kHz, tự động đánh thức khi cần, dự phòng Edge-TTS), nghe thử & chọn giọng trực tiếp ngay trên khung chat Antigravity hoặc qua `CHON_GIONG_DOC.bat` và render video MP4 Full HD 1080p.
 
 ---
 
@@ -38,12 +38,15 @@ tao-slide-va-video-khoi-dong/
 ├── SKILL.md                        # Bộ chỉ dẫn chuyên sâu cho AI
 ├── HUONG_DAN_CHO_GIAO_VIEN.txt     # Hướng dẫn chi tiết ngôn ngữ sư phạm
 ├── README.md                       # Tài liệu tổng quan
-├── LONG_TIENG_AI.bat               # Kéo thả PPTX để lồng tiếng AI phát thanh viên
+├── LONG_TIENG_AI.bat               # Kéo thả PPTX để lồng tiếng AI (kèm nghe thử)
+├── CHON_GIONG_DOC.bat              # Mở Phòng Nghe Thử & Chọn Giọng Đọc AI trên Web
+├── CAI_DAT_CIT_VOICE.bat           # Cài đặt 1-Click CIT Voice Studio Offline
 ├── XUAT_VIDEO_TU_PPTX.bat          # Kéo thả PPTX để xuất video MP4 Full HD
 └── scripts/
     ├── boc_tach_tai_lieu.py        # Bóc tách ảnh và chữ từ DOCX & PDF
+    ├── cit_voice_bridge.py         # Cầu nối CIT Offline (Auto-Wake, nghe thử, chọn giọng)
     ├── them_loi_binh_pptx.py       # Nạp lời bình vào Notes của slide
-    ├── long_tieng_pptx.py          # Lồng tiếng AI Edge-TTS tiếng Việt
+    ├── long_tieng_pptx.py          # Lồng tiếng AI Hybrid (CIT Offline + Edge-TTS)
     ├── xuat_video_pptx.py          # Xuất video bài giảng MP4 từ PowerPoint
     ├── patch_fonts.py              # Vá font toàn bộ file về Times New Roman
     └── tao_slide_chuan.py          # Script dựng khung slide mẫu 16:9

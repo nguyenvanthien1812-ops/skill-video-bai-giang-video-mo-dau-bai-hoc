@@ -138,6 +138,23 @@ if !errorlevel! neq 0 (
 )
 
 echo.
+echo [*] Kiem tra bo giong doc AI Offline (CIT Voice Studio)...
+if exist "%LOCALAPPDATA%\Programs\CIT Voice Studio\CIT-Voice-Studio.exe" (
+    echo [OK] Da cai dat CIT Voice Studio Offline (ho tro Nhan ban giong Thay/Co + 25 giong 3 mien)!
+) else (
+    echo [!] Chua cai CIT Voice Studio (Ho tro nhan ban GIONG THAT CUA THAY/CO + 25 giong 3 mien Offline).
+    set "INSTALL_CIT=N"
+    set /p "INSTALL_CIT=    Thay/Co co muon tai & cai dat luon CIT Voice Studio (~350MB) khong? [C/K, Enter=Bo qua]: "
+    if /I "!INSTALL_CIT!"=="C" (
+        "!PYTHON_EXE!" "%~dp0scripts\cit_voice_bridge.py" --install
+    ) else if /I "!INSTALL_CIT!"=="Y" (
+        "!PYTHON_EXE!" "%~dp0scripts\cit_voice_bridge.py" --install
+    ) else (
+        echo     -> Bo qua. Thay/Co co the chay file "CAI_DAT_CIT_VOICE.bat" bat ky luc nao sau nay!
+    )
+)
+
+echo.
 echo [*] Kiem tra ban quyen...
 "!PYTHON_EXE!" "%~dp0scripts\license_manager.py" --silent-check >nul 2>nul
 if !errorlevel! neq 0 (
