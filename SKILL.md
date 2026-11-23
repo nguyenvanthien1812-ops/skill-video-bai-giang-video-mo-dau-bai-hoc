@@ -379,6 +379,7 @@ Khi tạo file PPTX trên máy tính giáo viên:
      python scripts/long_tieng_pptx.py "<file_CoLoiBinh.pptx>" --voice "Hải Đăng"
      ```
    - **Quy tắc cho AI Agent khi Giáo viên muốn nghe thử / chọn giọng ngay trên khung chat Antigravity:**
+     + **Bước 0 (Kiểm tra ngầm trạng thái CIT):** Chạy `python scripts/cit_voice_bridge.py --check`. Nếu `"installed": false` (máy giáo viên mới chưa cài CIT Voice Studio), thông báo nhẹ nhàng rằng hiện mới có 2 giọng Edge-TTS, và hỏi giáo viên muốn em tự tải cài ngay (`python scripts/cit_voice_bridge.py --install`) hoặc chạy `CAI_DAT_CIT_VOICE.bat` để mở khóa 25 giọng 3 miền + nhân bản giọng thật. Nếu giáo viên đồng ý cài $\to$ chạy `python scripts/cit_voice_bridge.py --install --silent`.
      + **Thầy/Cô chỉ cần nhắn thẳng vào chat** (ví dụ: *"cho tôi nghe thử giọng để chọn"*, *"nghe thử giọng Trúc Ly"*, *"tôi muốn dùng giọng của tôi"*), KHÔNG cần mở file `.bat` bên ngoài:
        1. *Nếu Thầy/Cô nói nghe thử đích danh 1 giọng* (VD: *"nghe thử giọng Trúc Ly"*): AI chạy `python scripts/cit_voice_bridge.py --preview "Trúc Ly"` để **loa máy tính phát tiếng đọc mẫu trực tiếp ngay lập tức** (và nếu muốn nghe lại nhiều lần, tạo Widget nghe thử HTML nhúng `<agent-embed>` vào khung chat).
        2. *Nếu Thầy/Cô muốn nghe thử theo nhóm / vùng miền hoặc vài giọng hay để chọn* (VD: *"tôi muốn nghe thử 1 số giọng nữ ở miền bắc"*, *"nghe thử giọng nam miền nam"*): AI chạy 1 lệnh lọc & xuất hàng loạt file MP3 mẫu:
